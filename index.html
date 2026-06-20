@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio | Marcos Vinicius Doria Alves</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <nav>
+            <ul>
+                <li><a href="#sobre">Sobre mim</a></li>
+                <li><a href="#formacao">Formação</a></li>
+                <li><a href="#portfolio">Portfólio</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="sobre" class="section-content">
+        <div class="container">
+            <h1>Marcos Vinicius Doria Alves</h1>
+            <p class="subtitle">Estudante de Análise e Desenvolvimento de Sistemas</p>
+            <p>Olá! Sou morador de Campo Largo - PR e atualmente busco uma oportunidade de estágio em Tecnologia. Tenho forte interesse em desenvolvimento estruturado de software, manipulação de bancos de dados (SQL) e automação de processos cotidianos.</p>
+            <p><strong>LinkedIn:</strong> linkedin.com/in/marcos-doria-6bb2a0267</p>
+        </div>
+    </section>
+
+    <section id="formacao" class="section-content">
+        <div class="container">
+            <h2>Formação & Competências</h2>
+            
+            <h3>Acadêmica</h3>
+            <ul>
+                <li><strong>Tecnólogo em Análise e Desenvolvimento de Sistemas</strong> - Centro Universitário Internacional Uninter (Previsão: 2025 - 2028)</li>
+                <li>Foco em lógica de programação, engenharia de software e modelagem de dados.</li>
+            </ul>
+
+            <h3>Tecnologias e Competências</h3>
+            <ul>
+                <li><strong>Desenvolvimento Front-End:</strong> HTML5, CSS3 e JavaScript (ES6+).</li>
+                <li><strong>Linguagens de Programação:</strong> Java (Programação Orientada a Objetos) e Python.</li>
+                <li><strong>Banco de Dados:</strong> SQL (MySQL).</li>
+                <li><strong>Ferramentas e Controle:</strong> Git, GitHub e VS Code.</li>
+            </ul>
+
+            <h3>Experiência Profissional</h3>
+            <ul>
+                <li><strong>Aprendiz (Assessoria e Previdência)</strong> - Bradesco Seguros (2024 - 2026)</li>
+                <li><strong>Estagiário Administrativo</strong> - Prefeitura Municipal de Campo Largo (2024)</li>
+            </ul>
+
+            <h3>Idiomas</h3>
+            <p><strong>Inglês:</strong> Intermediário (Boa capacidade para leitura técnica e escrita).</p>
+        </div>
+    </section>
+
+    <section id="portfolio" class="section-content">
+        <div class="container">
+            <h2>Projetos Práticos</h2>
+            <div class="project-grid">
+                <div class="project-card">
+                    <h3>Simulador de Cofrinho Virtual (Java)</h3>
+                    <p>Aplicação orientada a objetos (Herança/Polimorfismo) para gerenciamento e conversão de moedas com ArrayList.</p>
+                    <a href="https://github.com/marcosdoria-dev/Cofrinho-Java--OOP-" target="_blank">Ver no GitHub</a>
+                </div>
+                <div class="project-card">
+                    <h3>Gestão de Ordens de Serviço (SQL)</h3>
+                    <p>Modelagem de banco de dados relacional focado em assistência técnica usando Joins, Filtros e Agregações.</p>
+                    <a href="https://github.com/marcosdoria-dev/Sistema-OS-SQL" target="_blank">Ver no GitHub</a>
+                </div>
+                <div class="project-card">
+                    <h3>Gerenciador de Listas (Python)</h3>
+                    <p>Aplicação interativa em Python para gerenciamento de listas de compras com validação de dados e tratamento de erros.</p>
+                    <a href="https://github.com/marcosdoria-dev/lista_compras_python" target="_blank">Ver no GitHub</a>
+                </div>
+                <div class="project-card">
+                    <h3>Fundamentos do HTML (NotebookLM)</h3>
+                    <p>Caderno temático sobre Fundamentos do HTML desenvolvido com o NotebookLM para o desafio de projeto da DIO.</p>
+                    <a href="https://github.com/marcosdoria-dev/desafio-dio-notebooklm" target="_blank">Ver no GitHub</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="section-content">
+        <div class="container">
+            <h2>Contato</h2>
+            <form id="contactForm">
+                <div class="form-group">
+                    <label for="name">Nome:</label>
+                    <input type="text" id="name" placeholder="Seu nome completo">
+                </div>
+                <div class="form-group">
+                    <label for="email">E-mail:</label>
+                    <input type="email" id="email" placeholder="seuemail@dominio.com">
+                </div>
+                <div class="form-group">
+                    <label for="message">Mensagem:</label>
+                    <textarea id="message" rows="5" placeholder="Sua mensagem aqui..."></textarea>
+                </div>
+                <button type="submit">Enviar Mensagem</button>
+            </form>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
